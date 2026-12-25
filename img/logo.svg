@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="64" fill="#7f1d1d"/>
+  <circle cx="64" cy="58" r="38" fill="#fef2f2"/>
+  <path d="M35 46h58c0 25-13 42-29 42S35 71 35 46z" fill="#b91c1c"/>
+  <path d="M93 54c14 2 17 19 5 25-5 3-10 1-13-1" fill="none" stroke="#b91c1c" stroke-width="7"/>
+  <path d="M51 38c-3-10 8-13 12-21M69 38c-2-9 8-12 11-19" fill="none" stroke="#fb923c" stroke-width="6" stroke-linecap="round"/>
+  <text x="64" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#fff">TN</text>
+</svg>

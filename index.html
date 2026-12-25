@@ -7,7 +7,7 @@
     <title>Titik Nol Coffee Kuwarasan</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="img/logotitiknol.jpeg" />
+    <link rel="icon" type="image/svg+xml" href="img/logo.svg" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -150,7 +150,7 @@
         align-items: center;
       }
 
-      /* Hero Section dengan Cover KOP.jpeg */
+      /* Hero Section */
       .hero {
         min-height: 85vh;
         display: flex;
@@ -163,7 +163,7 @@
             rgba(127, 29, 29, 0.65) 45%,
             rgba(10, 10, 10, 0.35) 100%
           ),
-          url("img/KOP.jpeg.jpeg");
+          url("img/header-bg.svg");
         background-size: cover;
         background-position: center right;
         position: relative;
@@ -619,7 +619,7 @@
     <!-- Navbar Start -->
     <nav class="navbar">
       <a href="#home" class="navbar-logo">
-        <img src="img/logotitiknol.jpeg" alt="Logo Titik Nol Coffee" />
+        <img src="img/logo.svg" alt="Logo Titik Nol Coffee" />
         <div class="logo-text">
           <span class="brand">TITIK <span>NOL</span> COFFEE</span>
           <span class="branch">Kuwarasan</span>
@@ -689,7 +689,7 @@
 
       <div class="about-grid">
         <img
-          src="img/header-bg.jpeg.jpg"
+          src="img/header-bg.svg"
           alt="Outlet Titik Nol Coffee Kuwarasan"
           class="about-img"
         />
@@ -740,7 +740,7 @@
         <div class="menu-card">
           <span class="menu-badge">Best Seller</span>
           <img
-            src="img/kopi.jpeg"
+            src="img/kopi-susu.svg"
             alt="Es Kopi Susu Titik Nol"
             class="menu-card-img"
           />
@@ -766,7 +766,7 @@
         <div class="menu-card">
           <span class="menu-badge">Favorit</span>
           <img
-            src="img/kopilate.jpeg"
+            src="img/kopi-gula-aren.svg"
             alt="Kopi Gula Aren"
             class="menu-card-img"
           />
@@ -903,7 +903,9 @@
     <!-- Footer End -->
 
     <script>
-      feather.replace();
+      if (window.feather) {
+        feather.replace();
+      }
 
       // Toggle menu mobile
       const hamburgerMenu = document.querySelector("#hamburger-menu");
